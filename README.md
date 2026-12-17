@@ -7,7 +7,7 @@ Personal learning repository for the [Hugging Face AI Agents Course](https://hug
 | Unit | Topic | Status | Notes / Code |
 | :--- | :--- | :---: | :--- |
 | **Unit 0** | Onboarding & Welcome | ⬜ Not Started | [notes.md](unit-0-onboarding/notes.md) |
-| **Unit 1** | Agent Fundamentals (*What is an Agent?*) | 🔄 In Progress | [notes.md](unit-1-agent-fundamentals/notes.md) |
+| **Unit 1** | Agent Fundamentals (*What is an Agent?*) | ✅ Completed | [notes.md](unit-1-agent-fundamentals/notes.md) |
 | **Unit 2.1** | Frameworks: `smolagents` | ⬜ Not Started | [notes.md](unit-2-frameworks/notes.md) |
 | **Unit 2.2** | Frameworks: `LlamaIndex` | ⬜ Not Started | [notes.md](unit-2-frameworks/notes.md) |
 | **Unit 2.3** | Frameworks: `LangGraph` | ⬜ Not Started | [notes.md](unit-2-frameworks/notes.md) |
@@ -19,8 +19,10 @@ Personal learning repository for the [Hugging Face AI Agents Course](https://hug
 
 ## Certification Milestones
 
-- [ ] **Unit 1 Certificate** — Fundamentals of Agents (Quiz + Hands-on `Alfred` agent)
+- [x] **Unit 1 Certificate** — Fundamentals of Agents (*Earned 2026-12-17*)
 - [ ] **Final Certificate** — Build, test, and evaluate agent on the course benchmark
+
+![Fundamentals of Agents Certificate](certificates/Fundamentals%20of%20Agents.png)
 
 ## Repository Structure
 
